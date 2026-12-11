@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#140610">
 <meta name="description" content="مهندسی پزشکی — نقشه‌راه مرحله‌ای SACE با آزمون تشخیصی و مسیر ادامه.">
 <meta property="og:title" content="BIOMEDICAL ENGINEERING | SACE Roadmap">
-<meta property="og:description" content="مهندسی پزشکی از دانشکدهٔ فنی و مهندسی، در نقطهٔ تلاقی فیزیولوژی، الکترونیک و داده. از ایمنی الکتریکی و زنجیرهٔ آنالوگ تا ثبت ECG/EMG/EEG، پردازش سیگنا">
+<meta property="og:description" content="مهندسی پزشکی در ایران معمولاً بین سه دانشکده تقسیم شده است: پزشکی فیزیولوژی می‌دهد، فنی الکترونیک، و کامپیوتر داده. دستگاه واقعی هر سه را با هم می‌خوا">
 <meta property="og:url" content="https://shaiinarab.github.io/sace-roadmap-biomedical/">
 <meta property="og:type" content="website">
 <link rel="canonical" href="https://shaiinarab.github.io/sace-roadmap-biomedical/">
@@ -74,18 +74,18 @@ footer a{color:var(--accent)}
 <div class="top"><span>SACE · مهندسی پزشکی</span><b>sace-roadmap-biomedical</b></div>
 <header class="header"><div class="wrap nav">
 <a class="brand" href="#top"><span class="mark">🫀</span><span>BIOMEDICAL<small>مهندسی پزشکی</small></span></a>
-<nav class="navlinks"><a href="#roadmap">مسیر یادگیری</a><a href="#projects">پروژه‌ها</a><a href="#rules">قاعده‌ها</a><a href="#sources">منابع</a></nav>
+<nav class="navlinks"><a href="#roadmap">مسیر یادگیری</a><a href="#tracks">ورودی‌ها</a><a href="#gaps">شکاف‌ها</a><a href="#projects">پروژه‌ها</a><a href="#rules">قاعده‌ها</a><a href="#sources">منابع</a></nav>
 <a class="nav-cta" href="https://github.com/Shaiinarab/sace-roadmap-biomedical">GitHub</a>
 </div></header>
 
-<nav class="sace-bar" aria-label="ناوبری مسیر"><a href="#start-here"><span class="n">01</span>شروع</a><a href="#roadmap"><span class="n">02</span>نقشه</a><a href="#sace-diag"><span class="n">03</span>آزمون تشخیصی</a><a href="#next-steps"><span class="n">04</span>ادامه</a><a href="#sources"><span class="n">05</span>منابع</a><a href="stages.html"><span class="n">06</span>مراحل</a></nav>
+<nav class="sace-bar" aria-label="ناوبری مسیر"><a href="#start-here"><span class="n">01</span>شروع</a><a href="#roadmap"><span class="n">02</span>نقشه</a><a href="#sace-diag"><span class="n">03</span>آزمون تشخیصی</a><a href="#next-steps"><span class="n">04</span>ادامه</a><a href="#sources"><span class="n">05</span>منابع</a></nav>
 
 <main id="main">
 <section class="hero" id="top"><div class="wrap">
 <p class="eyebrow">SACE ROADMAP · مهندسی پزشکی</p>
-<h1>سیگنال بدن را<br>قابل اندازه‌گیری کن.</h1>
-<p class="hero-copy">مهندسی پزشکی از دانشکدهٔ فنی و مهندسی، در نقطهٔ تلاقی فیزیولوژی، الکترونیک و داده. از ایمنی الکتریکی و زنجیرهٔ آنالوگ تا ثبت ECG/EMG/EEG، پردازش سیگنال، تصویربرداری DICOM و پوشیدنی کم‌مصرف. مرز روشن: نمونه‌سازی و پژوهش، نه تشخیص.</p>
-<div class="pills"><span class="pill">ECG/EMG/EEG</span><span class="pill">PhysioNet</span><span class="pill">NeuroKit2</span><span class="pill">DICOM</span><span class="pill">TinyML</span><span class="pill">ایمنی الکتریکی</span></div>
+<h1>بدن، سیگنال، نرم‌افزار.<br>هر سه با هم.</h1>
+<p class="hero-copy">مهندسی پزشکی در ایران معمولاً بین سه دانشکده تقسیم شده است: پزشکی فیزیولوژی می‌دهد، فنی الکترونیک، و کامپیوتر داده. دستگاه واقعی هر سه را با هم می‌خواهد؛ پس این مسیر شکاف‌های برنامهٔ درسی هر دو رشته را پر می‌کند تا از هر در وارد شوی و به یک خروجی مشترک برسی.</p>
+<div class="pills"><span class="pill">ECG/EMG/EEG</span><span class="pill">PhysioNet</span><span class="pill">NeuroKit2</span><span class="pill">DICOM/FHIR</span><span class="pill">IEC 60601</span><span class="pill">TinyML</span><span class="pill">ایمنی الکتریکی</span></div>
 <div class="actions"><a class="cta" href="#roadmap">شروع مسیر</a><a class="cta ghost" href="#sace-diag">آزمون تشخیصی: جایت کجاست؟</a></div>
 </div></section>
 <section class="sace-start" id="start-here"><p class="sace-eyebrow">SACE START HERE</p><h2>قبل از شروع «مهندسی پزشکی» — این‌ها را چک کن</h2><p class="sace-sub">این کارت نقطهٔ شروع صادقانهٔ مسیر است: اگر پیش‌نیازها را داری شروع کن، اگر نداری همین‌جا مسیر جایگزین را می‌بینی. بعد از آن یک آزمون تشخیصی پایین صفحه هست که جایت را دقیق می‌گوید.</p><ul class="sace-reqs"><li><b>فیزیک و ریاضی پایه</b><span>ولتاژ، جریان و سیگنال در حد دبیرستان؛ مرحلهٔ ۰ مرور می‌کند.</span></li><li><b>یک برد آردوینو/ESP32 یا شبیه‌ساز</b><span>اگر قطعه نداری، Wokwi و Tinkercad رایگان و مرورگری‌اند.</span></li><li><b>پایتون پایه</b><span>برای پردازش سیگنال و تصویر؛ مرحلهٔ ۳ به آن نیاز دارد.</span></li><li><b>تعهد به مرز اخلاقی</b><span>این مسیر ابزار پژوهش و نمونه‌سازی است، نه تشخیص یا درمان؛ هیچ ادعای بالینی مجاز نیست.</span></li></ul><div class="sace-meta"><span class="sace-tag">شروع: مبتدی</span><span class="sace-tag">۸ مرحله + پروژه پایانی</span><span class="sace-tag">سیگنال، تصویر، پوشیدنی</span><span class="sace-tag">دادهٔ آزاد PhysioNet + سخت‌افزار کم‌هزینه</span></div></section>
@@ -96,10 +96,25 @@ footer a{color:var(--accent)}
 <div class="grid"><article class="card"><span class="num">00</span><h3>فیزیولوژی برای مهندس</h3><p>سیگنال زیستی چیست و چه دامنه/فرکانسی دارد.</p><ul><li>پتانسیل عمل و فعالیت الکتریکی</li><li>نرخ نمونه‌برداری و پهنای باند هر سیگنال</li><li>نویز زیستی در برابر نویز دستگاهی</li></ul><span class="lvl">مبتدی</span></article><article class="card"><span class="num">01</span><h3>الکترونیک، ایمنی و ایزولاسیون</h3><p>قبل از اتصال به بدن، ایمنی.</p><ul><li>محدودیت جریان و ایزولاسیون</li><li>تغذیه، زمین و محافظت ورودی</li><li>انتخاب میکروکنترلر برای نمونه</li></ul><span class="lvl">مبتدی</span></article><article class="card"><span class="num">02</span><h3>ثبت سیگنال</h3><p>از الکترود تا ADC.</p><ul><li>الکترود، امپدانس تماس و آرتیفکت حرکت</li><li>تقویت و فیلتر آنالوگ پایه</li><li>AD8232 / BITalino / OpenBCI</li></ul><span class="lvl">میانی</span></article><article class="card"><span class="num">03</span><h3>پردازش سیگنال با پایتون</h3><p>نویز را حذف کن، سیگنال را تفسیر کن.</p><ul><li>ناچ ۵۰ هرتز و فیلترهای پایه</li><li>WFDB و رکوردهای PhysioNet</li><li>NeuroKit2 برای ECG/EDA/EMG</li></ul><span class="lvl">میانی</span></article><article class="card"><span class="num">04</span><h3>تصویربرداری پزشکی</h3><p>DICOM و تقسیم‌بندی.</p><ul><li>فراداده و هندسه در DICOM</li><li>pydicom و پیش‌پردازش</li><li>Dice/IoU و ارزیابی تقسیم‌بندی</li></ul><span class="lvl">میانی تا پیشرفته</span></article><article class="card"><span class="num">05</span><h3>پوشیدنی، BLE و TinyML</h3><p>مصرف انرژی، ارتباط و استنتاج روی دستگاه.</p><ul><li>BLE و بودجهٔ انرژی</li><li>استنتاج مدل کوچک روی MCU</li><li>حریم دادهٔ پوشیدنی</li></ul><span class="lvl">پیشرفته</span></article><article class="card"><span class="num">06</span><h3>اعتبارسنجی، اخلاق و مقررات</h3><p>مرز نمونهٔ پژوهشی و دستگاه پزشکی.</p><ul><li>اعتبارسنجی با دادهٔ مرجع</li><li>رضایت، گمنام‌سازی و حاکمیت داده</li><li>مسیر مقرراتی و ادعاهای مجاز</li></ul><span class="lvl">پیشرفته</span></article><article class="card"><span class="num">CAP</span><h3>پروژهٔ پایانی: مانیتور کم‌هزینه</h3><p>یک دستگاه نمونه با مرز ایمنی روشن.</p><ul><li>نیاز، مرز ایمنی و انتخاب سنسور</li><li>زنجیرهٔ آنالوگ + پردازش + نمایش</li><li>اعتبارسنجی و مستندسازی محدودیت</li></ul><span class="lvl">پایانی</span></article></div>
 </div></section>
 
+<section class="section alt" id="tracks"><div class="wrap">
+<h2>از کدام در وارد می‌شوی؟</h2>
+<p class="lead">این مسیر عمداً دو در دارد. یکی برای دانشجوی کامپیوتر که به این حوزه علاقه دارد و درس‌های سخت‌افزاری/زیستی را ندیده؛ یکی برای دانشجوی مهندسی پزشکی یا الکترونیک که مدار و فیزیولوژی را خوانده اما نرم‌افزار، داده و تست را کم دارد. هر دو به یک جا می‌رسند؛ فقط نقطهٔ شروع فرق دارد.</p>
+<div class="grid">
+<div class="card"><div class="num">A</div><h3>اگر دانشجوی کامپیوتر یا نرم‌افزاری</h3><p>از داده و کد شروع کن، سخت‌افزار را به‌اندازهٔ نیاز بردار.</p><ul><li>از مرحلهٔ ۰۳ (پردازش سیگنال) و ۰۴ (تصویربرداری) شروع کن؛ ۰۰ و ۰۱ را فقط برای مرز ایمنی بخوان.</li><li>الکترونیک را با شبیه‌ساز و ماژول آماده یاد بگیر، نه با طراحی از صفر.</li><li>تمرکز پورتفولیو: خط لولهٔ داده، اعتبارسنجی، و مستندسازی محدودیت‌ها.</li></ul></div>
+<div class="card"><div class="num">B</div><h3>اگر دانشجوی مهندسی پزشکی یا برق</h3><p>مدار و فیزیولوژی را داری؛ نرم‌افزار، داده و تست را کامل کن.</p><ul><li>۰۰ تا ۰۲ را مرور سریع کن و از ۰۳ جدی وارد شو.</li><li>پایتون، git، تست و نسخه‌بندی را جزو مهارت اصلی حساب کن، نه اضافه.</li><li>تمرکز پورتفولیو: کد قابل نگه‌داری برای دستگاه، نه فقط نمونهٔ آزمایشگاهی.</li></ul></div>
+</div>
+</div></section>
+
+<section class="section" id="gaps"><div class="wrap">
+<h2>درس‌هایی که برنامهٔ درسی جا گذاشته</h2>
+<p class="lead">این‌ها درس‌هایی هستند که در برنامهٔ کارشناسی ایران یا نیستند یا فقط تئوری‌اند. برای هر شکاف، یک جایگزین آزاد و قابل تمرین نوشته شده تا خودت پرش کنی؛ نه با حذف مبنا، بلکه با اضافه کردن همان چیزی که جا افتاده.</p>
+<div class="tablewrap"><table><thead><tr><th>شکاف</th><th>چرا اهمیت دارد</th><th>جایگزین آزاد</th></tr></thead><tbody><tr><td><strong>پردازش سیگنال زیستی عملی</strong></td><td>در بسیاری از برنامه‌ها تئوری مانده و به دادهٔ واقعی وصل نمی‌شود.</td><td>NeuroKit2 + PhysioNet/WFDB</td></tr><tr><td><strong>الکترونیک آنالوگ و زنجیرهٔ ثبت</strong></td><td>برای دانشجوی کامپیوتر تقریباً غایب است؛ بدون آن سیگنال معتبر نداری.</td><td>AD8232 + LTspice/Wokwi</td></tr><tr><td><strong>استانداردهای دادهٔ سلامت</strong></td><td>DICOM/HL7/FHIR معمولاً یک اشاره می‌شوند، اما شرط کار با بیمارستان‌اند.</td><td>pydicom · HAPI FHIR sandbox</td></tr><tr><td><strong>ایمنی الکتریکی و انطباق</strong></td><td>IEC 60601-1 و مرز دستگاه پزشکی/نمونهٔ پژوهشی در درس‌ها کم‌رنگ است.</td><td>خلاصهٔ استاندارد + چک‌لیست طراحی</td></tr><tr><td><strong>آزمایشگاه اندازه‌گیری و عدم‌قطعیت</strong></td><td>خطا و کالیبراسیون بدون آزمایشگاه جدی گرفته نمی‌شود.</td><td>بودجهٔ خطا + کالیبراسیون دو نقطه‌ای</td></tr><tr><td><strong>آمار و اعتبارسنجی بالینی</strong></td><td>حساسیت/ویژگی و فاصلهٔ اطمینان جای تمرین جدی ندارند.</td><td>ROC، CI و مجموعهٔ آزمون مستقل</td></tr><tr><td><strong>اخلاق، رضایت و گمنام‌سازی</strong></td><td>در برنامه‌ها یک بند است، در عمل یک مرحلهٔ کامل.</td><td>چک‌لیست de-identification</td></tr><tr><td><strong>نرم‌افزار دستگاه: تست، نسخه، OTA</strong></td><td>برای مهندسی پزشکی معمولاً خارج از برنامه است؛ برای کامپیوتری‌ها هم درس نمی‌شود.</td><td>pytest + نسخه‌بندی + به‌روزرسانی امضاشده</td></tr></tbody></table></div>
+</div></section>
+
 <section class="section alt" id="projects"><div class="wrap">
 <h2>پروژه‌های عملی</h2>
 <p class="lead">مفهوم بدون ساخت، فراموش می‌شود. این‌ها حداقلِ قابل ارائه برای پورتفولیو هستند.</p>
-<div class="grid"><article class="card"><h3>ECG یک‌کاناله</h3><p>با AD8232 یا دادهٔ PhysioNet، ضربان و HRV را استخراج کن.</p></article><article class="card"><h3>فیلتر نویز برق</h3><p>سیگنال آلوده بساز و اثر ناچ/پایین‌گذر را کمی کن.</p></article><article class="card"><h3>مرور DICOM</h3><p>یک مطالعهٔ آزاد را بخوان، هندسه را چک کن و یک ناحیه را تقسیم‌بندی کن.</p></article><article class="card"><h3>پوشیدنی کم‌مصرف</h3><p>دمای بدن/ضربان با ESP32 و بودجهٔ انرژی محاسبه‌شده.</p></article></div>
+<div class="grid"><article class="card"><h3>ECG یک‌کاناله</h3><p>با AD8232 یا دادهٔ PhysioNet، ضربان و HRV را استخراج کن.</p></article><article class="card"><h3>فیلتر نویز برق</h3><p>سیگنال آلوده بساز و اثر ناچ/پایین‌گذر را کمی کن.</p></article><article class="card"><h3>مرور DICOM</h3><p>یک مطالعهٔ آزاد را بخوان، هندسه را چک کن و یک ناحیه را تقسیم‌بندی کن.</p></article><article class="card"><h3>پوشیدنی کم‌مصرف</h3><p>دمای بدن/ضربان با ESP32 و بودجهٔ انرژی محاسبه‌شده.</p></article><article class="card"><h3>گزارش میان‌رشته‌ای</h3><p>یک سیگنال ECG را از الکترود تا گزارش بالینی-مهندسی دنبال کن: زنجیرهٔ ثبت، فیلتر، ویژگی، تفسیر و مرزهای اعتبار.</p></article><article class="card"><h3>پل DICOM ↔ FHIR</h3><p>فرادادهٔ چند مطالعه را با pydicom بخوان و به یک منبع FHIR نمونه نگاشت کن؛ جاهایی که نگاشت شکست می‌خورد را مستند کن.</p></article></div>
 </div></section>
 
 <section class="section" id="rules"><div class="wrap">
