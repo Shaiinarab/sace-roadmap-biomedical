@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#140610">
+<meta name="description" content="مهندسی پزشکی — نقشه‌راه مرحله‌ای SACE با آزمون تشخیصی و مسیر ادامه.">
+<meta property="og:title" content="BIOMEDICAL ENGINEERING | SACE Roadmap">
+<meta property="og:description" content="مهندسی پزشکی از دانشکدهٔ فنی و مهندسی، در نقطهٔ تلاقی فیزیولوژی، الکترونیک و داده. از ایمنی الکتریکی و زنجیرهٔ آنالوگ تا ثبت ECG/EMG/EEG، پردازش سیگنا">
+<meta property="og:url" content="https://shaiinarab.github.io/sace-roadmap-biomedical/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://shaiinarab.github.io/sace-roadmap-biomedical/">
+<title>BIOMEDICAL ENGINEERING Roadmap | SACE — نقشهٔ مراحل</title>
+<style>
+:root{color-scheme:dark;--bg:#140610;--panel:#250d18;--panel2:#2f1120;--line:#5a2436;--text:#fdeef1;--muted:#c99aa6;--accent:#ff7a90;--radius:20px;--ink:#140610}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:radial-gradient(ellipse at 84% 0%,#2f1120 0,transparent 36rem),radial-gradient(ellipse at 6% 42%,#250d18 0,transparent 32rem),var(--bg);color:var(--text);font-family:Vazirmatn,"Noto Sans Arabic",Tahoma,system-ui,sans-serif;line-height:1.9;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
+.skip{position:absolute;top:-3rem;right:1rem;background:var(--accent);color:var(--ink);padding:8px 14px;border-radius:8px;z-index:30}.skip:focus{top:12px}
+.top{border-bottom:1px solid var(--line);font-size:11px;color:var(--muted);padding:8px 16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.top b{color:var(--accent);letter-spacing:.1em;direction:ltr}
+.header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,#140610 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;direction:ltr;letter-spacing:.06em}
+.mark{width:38px;height:38px;border:1px solid var(--accent);border-radius:11px;display:grid;place-items:center;font-size:19px;background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.brand small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:0;text-align:right;direction:rtl}
+.navlinks{display:flex;gap:18px;color:var(--muted);font-size:12px;flex-wrap:wrap}
+.navlinks a:hover{color:var(--accent)}
+.nav-cta{border:1px solid var(--line);border-radius:999px;padding:7px 12px;color:var(--accent);font-size:12px;white-space:nowrap}
+.hero{padding:64px 0 8px}
+.eyebrow{font:11px system-ui;letter-spacing:.18em;color:var(--accent);direction:ltr;text-align:right;margin:0}
+h1{font-size:clamp(30px,5.2vw,52px);line-height:1.35;margin:10px 0 14px}
+.hero-copy{color:var(--muted);max-width:780px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.pill{border:1px solid var(--accent);color:var(--accent);border-radius:999px;padding:4px 13px;font-size:12px;background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:4px 0 30px}
+.cta{display:inline-block;background:var(--accent);color:var(--ink);font-weight:800;border-radius:12px;padding:11px 24px}
+.cta.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.section{padding:42px 0}
+.section.alt{background:color-mix(in srgb,var(--panel) 42%,transparent);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:clamp(22px,3.4vw,32px);margin:0 0 8px}
+.lead{color:var(--muted);margin:0 0 24px;max-width:780px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px;transition:border-color .18s ease,transform .18s ease}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card .num{font:700 12px system-ui;color:var(--accent);letter-spacing:.2em;direction:ltr;text-align:right}
+.card h3{margin:6px 0 8px;font-size:18px;line-height:1.5}
+.card p{color:var(--muted);font-size:13.5px;margin:0 0 8px}
+.card ul{color:var(--muted);font-size:13px;padding-right:18px;margin:0}
+.card li{margin:4px 0}
+.lvl{display:inline-block;margin-top:12px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:11px;color:var(--accent)}
+code{direction:ltr;display:inline-block;background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:0 7px;font-size:12px;color:var(--accent)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
+th,td{border-bottom:1px solid var(--line);padding:11px 14px;text-align:right;vertical-align:top}
+th{background:var(--panel2);color:var(--accent);font-weight:700}
+td{color:var(--muted)}tr:last-child td{border-bottom:0}
+.sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;padding:0;list-style:none;margin:0}
+.sources a{display:block;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px}
+.sources a:hover{border-color:var(--accent);color:var(--accent)}
+footer{border-top:1px solid var(--line);padding:26px 0 34px;color:var(--muted);font-size:12.5px}
+footer a{color:var(--accent)}
+@media(max-width:760px){
+  .navlinks{display:none}
+  .hero{padding:44px 0 4px}
+  .section{padding:32px 0}
+  .card{padding:16px}
+}
+@media(prefers-reduced-motion:reduce){.card:hover{transform:none}}
+</style>
+<link rel="stylesheet" href="./assets/sace-pathway.css">
+</head>
+<body>
+<a class="skip" href="#main">پرش به محتوای اصلی</a>
+<div class="top"><span>SACE · مهندسی پزشکی</span><b>sace-roadmap-biomedical</b></div>
+<header class="header"><div class="wrap nav">
+<a class="brand" href="#top"><span class="mark">🫀</span><span>BIOMEDICAL<small>مهندسی پزشکی</small></span></a>
+<nav class="navlinks"><a href="index.html">مسیر یادگیری</a><a href="index.html#projects">پروژه‌ها</a><a href="index.html#rules">قاعده‌ها</a><a href="index.html#sources">منابع</a></nav>
+<a class="nav-cta" href="https://github.com/Shaiinarab/sace-roadmap-biomedical">GitHub</a>
+</div></header>
+
+<nav class="sace-bar" aria-label="ناوبری مسیر"><a href="#start-here"><span class="n">01</span>شروع</a><a href="index.html"><span class="n">02</span>نقشه</a><a href="index.html#sace-diag"><span class="n">03</span>آزمون تشخیصی</a><a href="index.html#next-steps"><span class="n">04</span>ادامه</a><a href="index.html#sources"><span class="n">05</span>منابع</a></nav>
+
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+<p class="eyebrow">SACE ROADMAP · مهندسی پزشکی</p>
+<h1>سیگنال بدن را<br>قابل اندازه‌گیری کن.</h1>
+<p class="hero-copy">مهندسی پزشکی از دانشکدهٔ فنی و مهندسی، در نقطهٔ تلاقی فیزیولوژی، الکترونیک و داده. از ایمنی الکتریکی و زنجیرهٔ آنالوگ تا ثبت ECG/EMG/EEG، پردازش سیگنال، تصویربرداری DICOM و پوشیدنی کم‌مصرف. مرز روشن: نمونه‌سازی و پژوهش، نه تشخیص.</p>
+<div class="pills"><span class="pill">ECG/EMG/EEG</span><span class="pill">PhysioNet</span><span class="pill">NeuroKit2</span><span class="pill">DICOM</span><span class="pill">TinyML</span><span class="pill">ایمنی الکتریکی</span></div>
+<div class="actions"><a class="cta" href="#roadmap">شروع مسیر</a><a class="cta ghost" href="index.html#sace-diag">آزمون تشخیصی: جایت کجاست؟</a></div>
+</div></section>
+<section class="sace-start" id="start-here"><p class="sace-eyebrow">SACE START HERE</p><h2>قبل از شروع «مهندسی پزشکی» — این‌ها را چک کن</h2><p class="sace-sub">این کارت نقطهٔ شروع صادقانهٔ مسیر است: اگر پیش‌نیازها را داری شروع کن، اگر نداری همین‌جا مسیر جایگزین را می‌بینی. بعد از آن یک آزمون تشخیصی پایین صفحه هست که جایت را دقیق می‌گوید.</p><ul class="sace-reqs"><li><b>فیزیک و ریاضی پایه</b><span>ولتاژ، جریان و سیگنال در حد دبیرستان؛ مرحلهٔ ۰ مرور می‌کند.</span></li><li><b>یک برد آردوینو/ESP32 یا شبیه‌ساز</b><span>اگر قطعه نداری، Wokwi و Tinkercad رایگان و مرورگری‌اند.</span></li><li><b>پایتون پایه</b><span>برای پردازش سیگنال و تصویر؛ مرحلهٔ ۳ به آن نیاز دارد.</span></li><li><b>تعهد به مرز اخلاقی</b><span>این مسیر ابزار پژوهش و نمونه‌سازی است، نه تشخیص یا درمان؛ هیچ ادعای بالینی مجاز نیست.</span></li></ul><div class="sace-meta"><span class="sace-tag">شروع: مبتدی</span><span class="sace-tag">۸ مرحله + پروژه پایانی</span><span class="sace-tag">سیگنال، تصویر، پوشیدنی</span><span class="sace-tag">دادهٔ آزاد PhysioNet + سخت‌افزار کم‌هزینه</span></div></section>
+
+<section class="section" id="roadmap"><div class="wrap">
+<h2>نقشهٔ مرحله‌به‌مرحله</h2>
+<p class="lead">هر مرحله یک خروجی قابل نشان دادن دارد. سطح هر کارت نوشته شده تا بدانی از کجا وارد شوی؛ اگر جا ماندی، آزمون تشخیصی پایین صفحه دقیقاً می‌گوید کدام مفهوم را باید اول رفع کنی.</p>
+<div class="grid"><article class="card"><span class="num">00</span><h3>فیزیولوژی برای مهندس</h3><p>سیگنال زیستی چیست و چه دامنه/فرکانسی دارد.</p><ul><li>پتانسیل عمل و فعالیت الکتریکی</li><li>نرخ نمونه‌برداری و پهنای باند هر سیگنال</li><li>نویز زیستی در برابر نویز دستگاهی</li></ul><span class="lvl">مبتدی</span></article><article class="card"><span class="num">01</span><h3>الکترونیک، ایمنی و ایزولاسیون</h3><p>قبل از اتصال به بدن، ایمنی.</p><ul><li>محدودیت جریان و ایزولاسیون</li><li>تغذیه، زمین و محافظت ورودی</li><li>انتخاب میکروکنترلر برای نمونه</li></ul><span class="lvl">مبتدی</span></article><article class="card"><span class="num">02</span><h3>ثبت سیگنال</h3><p>از الکترود تا ADC.</p><ul><li>الکترود، امپدانس تماس و آرتیفکت حرکت</li><li>تقویت و فیلتر آنالوگ پایه</li><li>AD8232 / BITalino / OpenBCI</li></ul><span class="lvl">میانی</span></article><article class="card"><span class="num">03</span><h3>پردازش سیگنال با پایتون</h3><p>نویز را حذف کن، سیگنال را تفسیر کن.</p><ul><li>ناچ ۵۰ هرتز و فیلترهای پایه</li><li>WFDB و رکوردهای PhysioNet</li><li>NeuroKit2 برای ECG/EDA/EMG</li></ul><span class="lvl">میانی</span></article><article class="card"><span class="num">04</span><h3>تصویربرداری پزشکی</h3><p>DICOM و تقسیم‌بندی.</p><ul><li>فراداده و هندسه در DICOM</li><li>pydicom و پیش‌پردازش</li><li>Dice/IoU و ارزیابی تقسیم‌بندی</li></ul><span class="lvl">میانی تا پیشرفته</span></article><article class="card"><span class="num">05</span><h3>پوشیدنی، BLE و TinyML</h3><p>مصرف انرژی، ارتباط و استنتاج روی دستگاه.</p><ul><li>BLE و بودجهٔ انرژی</li><li>استنتاج مدل کوچک روی MCU</li><li>حریم دادهٔ پوشیدنی</li></ul><span class="lvl">پیشرفته</span></article><article class="card"><span class="num">06</span><h3>اعتبارسنجی، اخلاق و مقررات</h3><p>مرز نمونهٔ پژوهشی و دستگاه پزشکی.</p><ul><li>اعتبارسنجی با دادهٔ مرجع</li><li>رضایت، گمنام‌سازی و حاکمیت داده</li><li>مسیر مقرراتی و ادعاهای مجاز</li></ul><span class="lvl">پیشرفته</span></article><article class="card"><span class="num">CAP</span><h3>پروژهٔ پایانی: مانیتور کم‌هزینه</h3><p>یک دستگاه نمونه با مرز ایمنی روشن.</p><ul><li>نیاز، مرز ایمنی و انتخاب سنسور</li><li>زنجیرهٔ آنالوگ + پردازش + نمایش</li><li>اعتبارسنجی و مستندسازی محدودیت</li></ul><span class="lvl">پایانی</span></article></div>
+</div></section><p class="muted" style="margin:2rem 0"><a href="index.html">← برگشت به صفحهٔ اصلی مسیر</a> · <a href="index.html#sace-diag">آزمون تشخیصی</a> · <a href="index.html#next-steps">ادامهٔ مسیر</a></p></main>
+
+<footer><div class="wrap">
+<p><b>SACE · مهندسی پزشکی</b> — بخشی از اکوسیستم یادگیری انجمن علمی مهندسی کامپیوتر. وضعیت برنامه پیشنهادی است و تصویب رسمی نیست.</p>
+<p><a href="https://shaiinarab.github.io/sace-hub/programs/">همهٔ مسیرها</a> · <a href="https://shaiinarab.github.io/sace-hub/">هاب SACE</a> · <a href="https://github.com/Shaiinarab/sace-roadmap-biomedical">مخزن</a></p>
+</div></footer>
+<script>window.SACE_DIAG={"title": "آزمون تشخیصی مسیر — اول جایت را پیدا کن، بعد شروع کن", "intro": "به هر مرحله‌ای که بلد نیستی صادقانه «نمی‌دانم» بزن. نتیجه می‌گوید: تازه شروع می‌کنی، وسط مسیری، در آخرین ایستگاهی، یا روی یک مفهوم مشخص گیر کرده‌ای — و دقیقاً همان مفهوم کجاست.", "stages": [{"num": "00", "title": "فیزیولوژی برای مهندس", "qs": [{"q": "سیگنال ECG در واقع چه چیزی را ثبت می‌کند؟", "opts": ["فشار خون", "فعالیت الکتریکی قلب روی سطح پوست", "اکسیژن خون", "دمای بدن"], "a": 1, "concept": "مبانی الکتروفیزیولوژی قلب"}, {"q": "واحد هرتز در سیگنال زیستی یعنی چه؟", "opts": ["تعداد نمونه در ثانیه", "تعداد ضربان در دقیقه", "دامنهٔ سیگنال", "نویز"], "a": 0, "concept": "نرخ نمونه‌برداری"}]}, {"num": "01", "title": "الکترونیک و ایمنی", "qs": [{"q": "چرا در هر اتصال به بدن، جداسازی (isolation) و محدودیت جریان حیاتی است؟", "opts": ["چون باتری کم می‌آورد", "چون جریان کوچک از بدن می‌تواند خطرناک باشد و ایمنی بیمار مقدم است", "چون سیگنال ضعیف می‌شود", "چون استاندارد لازم نیست"], "a": 1, "concept": "ایمنی الکتریکی و ایزولاسیون"}, {"q": "آردوینو در برابر ESP32: مهم‌ترین تفاوت برای پروژهٔ پوشیدنی چیست؟", "opts": ["آردوینو وای‌فای ندارد و ESP32 دارد", "ESP32 میکروکنترلر با وای‌فای/بلوتوث داخلی است", "ESP32 آنالوگ ندارد", "آردوینو فقط ۳ ولت است"], "a": 1, "concept": "انتخاب میکروکنترلر"}]}, {"num": "02", "title": "ثبت سیگنال: ECG، EMG، EEG", "qs": [{"q": "برای ثبت ECG با AD8232 چه چیزی ضروری است؟", "opts": ["فیلتر دیجیتال کافی است", "الکترود درست، تقویت و فیلتر آنالوگ پایه پیش از ADC", "فقط کابل USB", "نرم‌افزار گرافیکی"], "a": 1, "concept": "زنجیرهٔ آنالوگ پیش از ADC"}, {"q": "الکترود خشک در برابر ژل: کدام چالش اصلی را دارد؟", "opts": ["قیمت", "امپدانس تماس بالاتر و نویز/حرکت‌آرتیفکت بیشتر", "عدم نیاز به تقویت", "دقت بی‌نهایت"], "a": 1, "concept": "امپدانس تماس الکترود"}]}, {"num": "03", "title": "پردازش سیگنال با پایتون", "qs": [{"q": "برای حذف نویز ۵۰ هرتز برق شهر چه فیلتری مناسب است؟", "opts": ["فیلتر بالاگذر", "ناچ (notch) باریک روی ۵۰ هرتز", "میانگین متحرک", "فیلتر پایین‌گذر وسیع"], "a": 1, "concept": "ناچ فیلتر و نویز برق"}, {"q": "پکیج WFDB/PhysioNet برای چه کاری است؟", "opts": ["طراحی مدار", "خواندن و کار با رکوردهای فیزیولوژیک استاندارد", "ویرایش ویدیو", "مدیریت پروژه"], "a": 1, "concept": "خواندن رکوردهای فیزیولوژیک"}]}, {"num": "04", "title": "تصویربرداری پزشکی", "qs": [{"q": "فایل DICOM چه چیزی را کنار پیکسل‌ها نگه می‌دارد؟", "opts": ["فقط نام بیمار", "فراداده (متادیتای) تصویربرداری: پارامترها، هندسه و اطلاعات مطالعه", "فقط رنگ", "هیچ چیز"], "a": 1, "concept": "فراداده در DICOM"}, {"q": "در تقسیم‌بندی (segmentation) تصویر پزشکی، معیار ارزیابی رایج چیست؟", "opts": ["دقت ظاهری چشم", "Dice/IoU در برابر ماسک مرجع", "سرعت اجرا", "حجم فایل"], "a": 1, "concept": "معیار Dice/IoU"}]}, {"num": "05", "title": "پوشیدنی، BLE و TinyML", "qs": [{"q": "چرا برای پوشیدنی، مصرف انرژی از دقت مطلق مهم‌تر می‌شود؟", "opts": ["چون باتری کوچک است و شارژ مکرر تجربه را می‌کشد", "چون دقت مهم نیست", "چون BLE انرژی نمی‌برد", "چون سنسور ارزان است"], "a": 1, "concept": "مصرف انرژی در پوشیدنی"}, {"q": "TinyML برای چه چیزی روی میکروکنترلر استفاده می‌شود؟", "opts": ["آموزش مدل بزرگ", "استنتاج مدل کوچک روی دستگاه بدون ابر", "ذخیره‌سازی ویدیو", "رمزنگاری"], "a": 1, "concept": "استنتاج روی دستگاه"}]}, {"num": "06", "title": "اعتبارسنجی، اخلاق و مقررات", "qs": [{"q": "یک نمونهٔ اولیهٔ دانشگاهی چه زمانی می‌تواند «دستگاه پزشکی» نامیده شود؟", "opts": ["هر زمان که کار کند", "پس از ارزیابی بالینی و مسیر مقرراتی؛ وگرنه نمونهٔ پژوهشی است", "وقتی زیبا باشد", "وقتی وای‌فای داشته باشد"], "a": 1, "concept": "مرز پژوهش و دستگاه تنظیم‌شده"}, {"q": "برای دادهٔ بیماران، حداقل کار درست چیست؟", "opts": ["حذف نام فایل", "رضایت/مجوز، گمنام‌سازی، ذخیره‌سازی امن و محدودیت دسترسی", "ارسال در گروه", "تبدیل به PDF"], "a": 1, "concept": "حاکمیت دادهٔ سلامت"}]}, {"num": "07", "title": "پروژهٔ پایانی: مانیتور علائم حیاتی کم‌هزینه", "qs": [{"q": "در ساخت مانیتور نمونه، کدام ترتیب درست است؟", "opts": ["خرید قطعه و چاپ PCB", "تعریف نیاز و مرز ایمنی ← انتخاب سنسور ← زنجیرهٔ آنالوگ ← پردازش ← اعتبارسنجی با دادهٔ مرجع", "نوشتن اپ", "ساخت ویدیو"], "a": 1, "concept": "طراحی از نیاز و ایمنی"}]}], "nextLinks": [{"t": "سیگنال به تصویر: تصویربرداری پیشرفته", "href": "https://shaiinarab.github.io/sace-roadmap-biomedical/#projects", "d": "از DICOM و تقسیم‌بندی به بازسازی و مدل‌های عمیق؛ با دادهٔ آزاد."}, {"t": "الکترونیک و ساخت برد", "href": "https://shaiinarab.github.io/sace-roadmap-electronics/", "d": "طراحی PCB و نمونهٔ سخت‌افزاری در مسیر الکترونیک."}, {"t": "داده و مدل زیستی", "href": "https://shaiinarab.github.io/sace-roadmap-bioinformatics/", "d": "تحلیل دادهٔ زیستی و ژنومی در مسیر بیوانفورماتیک."}, {"t": "کارگاه: ایمنی و اخلاق در آزمایش", "href": "https://shaiinarab.github.io/sace-hub/programs/", "d": "چک‌لیست ایمنی و مرزهای پژوهشی پیش از هر کار با نمونه."}]};</script><script src="./assets/sace-diag.js"></script></body>
+</html>
