@@ -10,7 +10,7 @@ verified: 2026-12-11
 
 # BIOMEDICAL ENGINEERING Roadmap | SACE — agent instructions
 
-Repo `sace-roadmap-biomedical` (folder `roadmaps/biomedical-roadmap/`, independent git clone — the Uni
+Repo `sace-roadmap-biomedical` (folder `association/roadmaps/biomedical-roadmap/`, independent git clone — the Uni
 workspace is not one repo, so there is no workspace-level undo here).
 
 ## Read first (pointers, do not rediscover)
